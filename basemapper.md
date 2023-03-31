@@ -11,7 +11,7 @@ schemas.
 
 Basemapper does not store anything in memory, all processing
 is done as a stream, so large areas can be downloaded. Time to go buy a
-really large hard drive... You can also use this map tile cache for
+really large hard drive. You can also use this map tile cache for
 any program that supports a TMS data source. Luckily once downloaded,
 you don't have to update the map tile cache very often, but it's also
 easy to do so when you need to.
@@ -56,7 +56,10 @@ which will show more details about the download and processing progress.
 
 ### Example 1: Convert an ODK form with default settings
 
-    python Basemapper.py input_form.xml
+- Streamlines the process of creating basemaps for mobile apps
+- Creates easily usable cache files for mobile apps
+- Allows for easy integration of custom maps into data collection workflows for ODK Collect
+- Is particularly helpful for fieldwork or data collection in remote or hard-to-reach areas
 
 In this example, the script will use default settings for zoom levels, boundary, tile cache, output file name, and imagery source to generate a map output. The input file is `input_form.xml`.
 
